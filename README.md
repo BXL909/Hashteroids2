@@ -1,4 +1,4 @@
-# Hashteroids2 🕹️
+# Hashteroids 2 🕹️
 
 A sequel to my Bitcoin themed twist on the classic Asteroids game
 
